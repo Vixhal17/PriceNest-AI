@@ -1,0 +1,16 @@
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\controller\GlobalExceptionHandler.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\controller\PredictionController.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\ComparisonRequest.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\MlPredictionPayload.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\MlPredictionResponse.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\PredictionRequest.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\PredictionResponse.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\RecommendationResponse.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\dto\TrendPointResponse.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\model\PredictionRecord.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\model\PropertyRecord.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\repository\PredictionRepository.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\repository\PropertyRepository.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\service\MlClientService.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\service\PropertyService.java
+C:\Users\Vishal\Desktop\JavaProject\backend\src\main\java\com\realestate\valuation\ValuationApplication.java
